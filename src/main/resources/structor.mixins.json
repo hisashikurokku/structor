@@ -1,0 +1,21 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "com.kurokku.structor.mixin",
+	"compatibilityLevel": "JAVA_8",
+	"refmap": "structor-refmap.json",
+	"mixins": [
+		"StructureFeatureMixin",
+		"ServerWorldMixin",
+		"MinecraftServerMixin",
+		"StructuresConfigMixin",
+		"StructurePoolMixin",
+		"MoreOptionsDialogMixin",
+		"CreateWorldScreenAccessor",
+		"GeneratorTypeMixin",
+		"StructurePoolBasedGeneratorMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
